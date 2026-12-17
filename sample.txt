@@ -1,0 +1,1 @@
+Fictional classroom demo. Project Orion submissions close on 21 January 2027. Teams may have up to four members. The evaluation rubric awards 40 points for correctness and 30 for documentation.
